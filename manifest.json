@@ -1,0 +1,12 @@
+{
+    "display_name": "酒馆一起听",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "description": "在和角色聊天时一起听歌并计时，每个角色的计时时间独立且可累计，支持URL和本地上传歌曲",
+    "homepage": "https://github.com/yourusername/酒馆一起听",
+    "repository": "https://github.com/yourusername/酒馆一起听",
+    "entry": "index.js",
+    "tags": ["music", "timer", "entertainment"],
+    "api_version": "1.0.0"
+}
+

@@ -1,0 +1,148 @@
+/* 酒馆一起听插件样式 */
+
+.music-timer-container {
+    background: var(--SmartThemeBodyColor, #ffffff);
+    border: 1px solid var(--SmartThemeBorderColor, #e0e0e0);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.music-timer-header {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--SmartThemeBorderColor, #e0e0e0);
+}
+
+.music-timer-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: var(--SmartThemeBodyColor, #333);
+    font-weight: 600;
+}
+
+.music-timer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timer-section {
+    background: var(--SmartThemeBlurTintColor, #f5f5f5);
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.timer-display {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--SmartThemeBodyColor, #333);
+    font-family: 'Courier New', monospace;
+}
+
+.music-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.music-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.music-url-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 8px 12px;
+    border: 1px solid var(--SmartThemeBorderColor, #ddd);
+    border-radius: 4px;
+    font-size: 14px;
+    background: var(--SmartThemeBodyColor, #fff);
+    color: var(--SmartThemeBodyColor, #333);
+}
+
+.music-url-input:focus {
+    outline: none;
+    border-color: var(--SmartThemeAccentColor, #4a9eff);
+    box-shadow: 0 0 0 2px rgba(74, 158, 255, 0.2);
+}
+
+.music-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    background: var(--SmartThemeAccentColor, #4a9eff);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.music-btn:hover {
+    background: var(--SmartThemeAccentColorHover, #3a8eef);
+}
+
+.music-btn:active {
+    transform: scale(0.98);
+}
+
+.music-info {
+    padding: 8px;
+    background: var(--SmartThemeBlurTintColor, #f5f5f5);
+    border-radius: 4px;
+    font-size: 13px;
+    color: var(--SmartThemeBodyColor, #666);
+}
+
+.character-section {
+    padding: 10px;
+    background: var(--SmartThemeBlurTintColor, #f5f5f5);
+    border-radius: 6px;
+}
+
+.character-info {
+    font-size: 14px;
+    color: var(--SmartThemeBodyColor, #666);
+}
+
+/* 暗色主题支持 */
+@media (prefers-color-scheme: dark) {
+    .music-timer-container {
+        background: var(--SmartThemeBodyColor, #1e1e1e);
+        border-color: var(--SmartThemeBorderColor, #333);
+    }
+    
+    .timer-section,
+    .music-info,
+    .character-section {
+        background: var(--SmartThemeBlurTintColor, #2a2a2a);
+    }
+    
+    .music-url-input {
+        background: var(--SmartThemeBodyColor, #2a2a2a);
+        color: var(--SmartThemeBodyColor, #fff);
+        border-color: var(--SmartThemeBorderColor, #444);
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .music-controls {
+        flex-direction: column;
+    }
+    
+    .music-url-input {
+        width: 100%;
+    }
+    
+    .music-btn {
+        width: 100%;
+    }
+}
+
